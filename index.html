@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grotix</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- META TAGS -->
+    <meta name="description" content="AI-Driven Precision Irrigation for Smarter, Water-Efficient Farming.">
+    <meta name="keywords" content="Grotix, farming, water, irrigation, sensors, machine learning, agriculture">
+    <meta name="author" content="Celevi">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Grotix">
+    <meta property="og:title" content="Celevi - Grotix">
+    <meta property="og:description" content="AI-Driven Precision Irrigation for Smarter, Water-Efficient Farming.">
+    <meta property="og:type" content="website">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="public/assets/images/logo/simpleIco.ico" sizes="32x32" />
+
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- STYLES -->
+    <link href="https://unpkg.com/@csstools/normalize.css" rel="stylesheet"/> <!-- Normalize CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="public/assets/styles/components/variables.css"> <!-- CSS Variables -->
+    <link rel="stylesheet" href="public/assets/styles/components/header.css"> <!-- CSS Header -->
+    <link rel="stylesheet" href="public/assets/styles/index.css"> <!-- Main CSS -->
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+    <div class="grotix__logo">
+        <img src="public/assets/images/logo/b&w.png" alt="Grotix Logo">
+    </div>
+    <nav class="header__nav" aria-label="Main Navigation">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#hero" class="header__nav-link active" data-i18n="nav.hero">General</a></li>
+            <li class="header__nav-item"><a href="#services" class="header__nav-link" data-i18n="nav.services">Services</a></li>
+            <li class="header__nav-item"><a href="#app" class="header__nav-link" data-i18n="nav.app">App</a></li>
+            <li class="header__nav-item"><a href="#us" class="header__nav-link" data-i18n="nav.about">Us</a></li>
+            <li class="header__nav-item"><a href="#contact" class="header__nav-link" data-i18n="nav.contact">Contact</a></li>
+            <li class="header__nav-item"><a href="#social" class="header__nav-link" data-i18n="nav.social">Social</a></li>
+            <li class="header__nav-item"><div class="cta"><a href="" data-i18n="hero.get">GET NOW!</a></div></li>
+        </ul>
+    </nav>
+    <div class="header__language-selector">
+        <button class="language-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button class="language-btn" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <!-- HAMBURGER -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<!-- HERO SECTION-->
+<main>
+    <section class="hero" id="hero">
+        <div class="hero__upper">
+            <div class="hero__upper-text">
+                <h1 class="hero__title" data-i18n="hero.title">Grotix</h1>
+                <p class="hero__description" data-i18n="hero.description">
+                    AI-Driven Precision Irrigation for Smarter, Water-Efficient Farming.
+                </p>
+            </div>
+            <div class="hero__upper_btn">
+                <div class="cta">
+                    <a href="" class="btn btn--text" data-i18n="hero.get">GET NOW!</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero__lower">
+            <div class="carousel">
+                <div class="carousel__track">
+                    <img src="public/assets/images/carrusel/1.jpg" alt="Grotix 1">
+                    <img src="public/assets/images/carrusel/2.jpg" alt="Grotix 2">
+                    <img src="public/assets/images/carrusel/3.jpg" alt="Grotix 3">
+                    <img src="public/assets/images/carrusel/4.jpg" alt="Grotix 4">
+                    <img src="public/assets/images/carrusel/5.jpg" alt="Grotix 5">
+                    <img src="public/assets/images/carrusel/6.jpg" alt="Grotix 6">
+                    <img src="public/assets/images/carrusel/7.jpg" alt="Grotix 7">
+                    <img src="public/assets/images/carrusel/8.jpg" alt="Grotix 8">
+
+                    <img src="public/assets/images/carrusel/1.jpg" alt="Grotix 1">
+                    <img src="public/assets/images/carrusel/2.jpg" alt="Grotix 2">
+                    <img src="public/assets/images/carrusel/3.jpg" alt="Grotix 3">
+                    <img src="public/assets/images/carrusel/4.jpg" alt="Grotix 4">
+                    <img src="public/assets/images/carrusel/5.jpg" alt="Grotix 5">
+                    <img src="public/assets/images/carrusel/6.jpg" alt="Grotix 6">
+                    <img src="public/assets/images/carrusel/7.jpg" alt="Grotix 7">
+                    <img src="public/assets/images/carrusel/8.jpg" alt="Grotix 8">
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+    <div class="services__grid">
+        <div class="services__grid-left">
+            <div class="services__grid-left-upper grid-item">
+                <div class="grid-item__content">
+                    <h1 data-i18n="services.grid1">Real time monitoring using sensors</h1>
+                    <p data-i18n="services.grid1.desc">High-precision sensors for measuring ambient temperature, relative humidity, soil moisture, and sunlight levels.</p>
+                </div>
+                <div class="grid-item__image">
+                    <img src="public/assets/images/sun.png" alt="Sun and sensors">
+                </div>
+            </div>
+            <div class="services__grid-left-lower grid-item">
+                <div class="grid-item__content">
+                    <h1 data-i18n="services.grid5">Dual Grow Setup</h1>
+                    <p data-i18n="services.grid5.desc">Manual crop configuration capability for cases where the camera is not the preferred method</p>
+                </div>
+                <div class="grid-item__image">
+                    <img src="public/assets/images/crops.png" alt="Crops icon">
+                </div>
+            </div>
+        </div>
+        <div class="services__grid-right">
+            <div class="services__grid-right-un grid-item">
+                <div class="grid-item__content">
+                    <h1 data-i18n="services.grid2">Intelligent Crop Identification</h1>
+                    <p data-i18n="services.grid2.desc">Machine vision module integrated into the microcontroller that automatically recognizes the type of plant to adjust specific irrigation parameters.</p>
+                </div>
+                <div class="grid-item__image">
+                    <img src="public/assets/images/iot.png" alt="AI cubes">
+                </div>
+            </div>
+
+            <div class="services__grid-right-trois">
+                <div class="services__trois-left grid-item">
+                    <div class="grid-item__content">
+                        <h1 data-i18n="services.grid3">Adaptive Automatic Irrigation</h1>
+                        <p data-i18n="services.grid3.desc">Pumping system with adjustable range logic that activates according to the plant's metabolic needs and environmental conditions.</p>
+                    </div>
+                    <div class="grid-item__image">
+                        <img src="public/assets/images/irrigation.png" alt="Irrigation pump">
+                    </div>
+                </div>
+                <div class="services__trois-right grid-item">
+                    <div class="grid-item__content">
+                        <h1 data-i18n="services.grid4">Manual/Remote Irrigation Control</h1>
+                        <p data-i18n="services.grid4.desc">Manual activation function from the application for direct user interventions.</p>
+                    </div>
+                    <div class="grid-item__image">
+                        <img src="public/assets/images/phone.png" alt="Phone control">
+                    </div>
+                </div>
+            </div>
+
+            <div class="services__grid-right-deux grid-item">
+                <div class="grid-item__content">
+                    <h1 data-i18n="services.grid6">Real-Time Telemetry Dashboard</h1>
+                    <p data-i18n="services.grid6.desc">Detailed visualization of the growing environment status and irrigation mode management through a mobile and web application.</p>
+                </div>
+                <div class="grid-item__image">
+                    <img src="public/assets/images/dashboard.png" alt="Dashboard icon">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- APP SECTION -->
+<section class="app" id="app">
+    <div class="app__left">
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.92/build/spline-viewer.js"></script>
+        <spline-viewer url="https://prod.spline.design/Xv5Aia5KFl9pbZoX/scene.splinecode"></spline-viewer>
+    </div>
+    <div class="app__right">
+        <h1 data-i18n="app.mobile">Your crops in the palm of your hand</h1>
+        <p data-i18n="app.description">Access Grotix’s AI-powered insights directly on your phone. From automated crop identification to detailed water-saving reports, our app turns complex sensor data into actionable decisions for a better harvest.</p>
+        <div class="app__buttons">
+            <p data-i18n="app.download">Download on</p>
+            <div>
+                <a href="" target="_blank" class="download-btn" aria-label="Download Google Play">
+                    <img src="public/assets/images/googleplay.png" alt="Google Play Store Badge">
+                </a>
+                <a href="" target="_blank" class="download-btn" aria-label="Download App Store">
+                    <img src="public/assets/images/apple.png" alt="App Store Badge">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT US SECTION -->
+<section class="us" id="us">
+    <div class="bg-blobs">
+        <div class="blob blob--lg blob--left pink"></div>
+        <div class="blob blob--lg blob--right blue"></div>
+        <div class="blob blob--md blob--top pink"></div>
+        <div class="blob blob--sm blob--floating1 blue"></div>
+        <div class="blob blob--sm blob--floating2 pink"></div>
+    </div>
+    <div class="us__info">
+        <h1 class="hero__title">Celevi</h1>
+        <p data-i18n="us.description">
+            We are a startup from the Peruvian University of Applied Sciences (UPC) that promotes smart agriculture through Grotix, a scalable IoT platform designed to optimize irrigation through precision sensors and a centralized architecture.
+        </p>
+        <p data-i18n="us.description2">
+            Through automation and the use of data, we seek to mitigate hunger and promote public health, transforming the management of agricultural resources into an engine of social well-being and national sustainability.
+        </p>
+    </div>
+    <img src="public/assets/images/logo/celevi_logo.png" alt="Celevi Logo"/>
+</section>
+
+<!-- CONTACT US SECTION -->
+<section class="contact" id="contact">
+    <div class="contact__container">
+        <div class="cursor-glow"></div>
+
+        <div class="contact__left">
+            <div class="contact__card-stack">
+                <div class="contact__card-bg"></div>
+
+                <form class="contact__form" id="contactForm" novalidate>
+
+                    <p class="form-section-label" data-i18n="contact.form.label">Get in Touch</p>
+
+                    <div class="form-row">
+                        <div class="cf-group">
+                            <label for="name" data-i18n="contact.name">Name <span class="req">*</span></label>
+                            <input type="text" id="name" name="name" required
+                                   data-placeholder-i18n="contact.name.placeholder" placeholder="Jane Doe">
+                        </div>
+                        <div class="cf-group">
+                            <label for="email" data-i18n="contact.email">Email <span class="req">*</span></label>
+                            <input type="email" id="email" name="email" required
+                                   data-placeholder-i18n="contact.email.placeholder" placeholder="jane@farm.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row full">
+                        <div class="cf-group">
+                            <label for="subject" data-i18n="contact.subject">Subject <span class="req">*</span></label>
+                            <input type="text" id="subject" name="subject" required
+                                   data-placeholder-i18n="contact.subject.placeholder" placeholder="What's on your mind?">
+                        </div>
+                    </div>
+
+                    <div class="form-divider"></div>
+
+                    <div class="form-row full">
+                        <div class="cf-group">
+                            <label for="message" data-i18n="contact.message">Message <span class="req">*</span></label>
+                            <textarea id="message" name="message" rows="5" required
+                                      data-placeholder-i18n="contact.message.placeholder"
+                                      placeholder="Tell us about your project, questions, or ideas..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-submit-row">
+                        <p class="form-submit-note" data-i18n="contact.form.note">We'll get back to you within 2 business days.</p>
+                        <button type="submit" class="btn__send" id="contactSendBtn" data-i18n="contact.send">SEND</button>
+                    </div>
+
+                    <div class="form-status" id="contactStatus"></div>
+
+                </form>
+            </div>
+        </div>
+
+        <div class="contact__right">
+            <div class="contact__right-info">
+                <h1 data-i18n="contact.title">Let's grow the future together</h1>
+                <p data-i18n="contact.description">Have questions about our IoT sensors or the Grotix platform? Whether you are a solo producer or represent a large association, we're ready to answer your technical and commercial inquiries.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SOCIAL MEDIA SECTION -->
+<section class="social" id="social">
+    <div class="social__container">
+        <h2 data-i18n="social.title">Find us everywhere</h2>
+        <div class="social__icons">
+            <a target="_blank" href="https://www.instagram.com/grotix.by.celevi?igsh=ejJkMmw1bHF6cGll" class="social__icon-link"><i class="fab fa-instagram"></i></a>
+            <a target="_blank" href="https://www.facebook.com/profile.php?id=61589334366136" class="social__icon-link"><i class="fab fa-facebook-f"></i></a>
+            <a target="_blank" href="https://x.com/grotix99540" class="social__icon-link"><i class="fab fa-twitter"></i></a>
+            <a target="_blank" href="https://www.linkedin.com/in/grotix-by-celevi-982a4a408/" class="social__icon-link"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </div>
+</section>
+<section class="video-container" id="video">
+    <div class="video-wrapper">
+        <h2 data-i18n="video.title">Experience Grotix in Action</h2>
+        <div class="video-responsive">
+            <iframe
+                    src="https://www.youtube.com/embed/Xd_fuhsaMHY"
+                    title="Grotix Presentation"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<div class="color-separator">
+</div>
+<footer class="footer">
+    <div class="footer__container">
+        <div class="footer__grid">
+            <div class="footer__col">
+                <div class="footer__logo">
+                    <img src="public/assets/images/logo/b&w.png" alt="Grotix Logo">
+                </div>
+                <p class="footer__tagline" data-i18n="footer.tagline">AI-Driven Precision Irrigation for Smarter Farming.</p>
+                <div class="footer__social-min">
+                    <a target="_blank" href="https://www.instagram.com/grotix.by.celevi?igsh=ejJkMmw1bHF6cGll"><i class="fab fa-instagram"></i></a>
+                    <a target="_blank" href="https://www.facebook.com/profile.php?id=61589334366136"><i class="fab fa-facebook"></i></a>
+                    <a target="_blank" href="https://x.com/grotix99540"><i class="fab fa-twitter"></i></a>
+                    <a target="_blank" href="https://www.linkedin.com/in/grotix-by-celevi-982a4a408/"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__col">
+                <h3 data-i18n="footer.nav.title">Navigation</h3>
+                <ul class="footer__links">
+                    <li><a href="index.html#hero" data-i18n="nav.hero">General</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#app" data-i18n="nav.app">App</a></li>
+                    <li><a href="index.html#us" data-i18n="nav.about">Us</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h3 data-i18n="footer.legal.title">Legal</h3>
+                <ul class="footer__links">
+                    <li><a href="public/terms.html" data-i18n="footer.terms">Terms and Conditions</a></li>
+                    <li><a href="public/privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+                    <li><a href="public/cookies.html" data-i18n="footer.cookies">Cookies Policy</a></li>
+                    <li><a href="public/complaints.html" data-i18n="footer.complaints">Complaints Book</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h3 data-i18n="footer.support.title">Support</h3>
+                <ul class="footer__links">
+                    <li><a href="public/help.html" data-i18n="footer.help">Help</a></li>
+                    <li><a href="public/faq.html" data-i18n="footer.faq">Frequent Questions</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p data-i18n="footer.chvr">© 2026 Grotix - Celevi. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="public/assets/scripts/i18n.js"></script>
+<script src="public/assets/scripts/index.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</body>
+</html>
